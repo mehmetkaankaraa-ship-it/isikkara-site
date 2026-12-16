@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>İçerik Paneli | Işık Kara</title>
+</head>
+<body>
+<script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+<script>
+  CMS.registerPreviewStyle('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap');
+  CMS.registerPreviewStyle('/assets/site.css');
+  CMS.registerPreviewTemplate('blog', createClass({
+    render: function () {
+      var e = this.props.entry, img = e.getIn(['data', 'image']);
+      var cover = img ? h('figure', {className: 'photo cover'}, h('img', {src: this.props.getAsset(img).toString(), alt: ''})) : null;
+      return h('div', {},
+        h('section', {className: 'phead articlehead'}, h('div', {className: 'wrap in'},
+          h('h1', {}, e.getIn(['data', 'title'])),
+          h('p', {}, e.getIn(['data', 'description'])))),
+        h('section', {className: 'sec white'},
+          h('div', {className: 'wrap'}, cover),
+          h('div', {className: 'wrap reading notoc'}, h('article', {}, this.props.widgetFor('body')))));
+    }
+  }));
+</script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+# Işık Kara içerik paneli (Decap CMS) ayarları
+backend:
+  name: github
+  repo: mehmetkaankaraa-ship-it/isikkara-site   # <- GitHub kullanıcı adı / repo adı
+  branch: main
+  commit_messages:
+    create: "Yeni yazı: {{slug}}"
+    update: "Yazı güncellendi: {{slug}}"
+    delete: "Yazı silindi: {{slug}}"
+    uploadMedia: "Görsel yüklendi: {{path}}"
+    deleteMedia: "Görsel silindi: {{path}}"
+
+locale: tr
+site_url: https://isikkara.com
+display_url: https://isikkara.com
+
+media_folder: static/img/blog
+public_folder: /img/blog
+
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  - name: blog
+    label: Blog yazıları
+    label_singular: Yazı
+    description: Kaydettiğiniz yazı 1-2 dakika içinde sitede yayına girer. "Taslak" kutusu işaretliyse yayınlanmaz.
+    folder: content/blog
+    create: true
+    slug: "{{slug}}"
+    extension: md
+    format: frontmatter
+    summary: "{{title}} · {{date | date('DD.MM.YYYY')}} · {{lang | upper}}{{draft | ternary(' · TASLAK', '')}}"
+    sortable_fields: ["date", "title"]
+    view_filters:
+      - {label: "Türkçe", field: lang, pattern: "tr"}
+      - {label: "İngilizce", field: lang, pattern: "en"}
+      - {label: "Taslaklar", field: draft, pattern: true}
+    fields:
+      - {label: "Başlık", name: title, widget: string}
+      - label: "Dil"
+        name: lang
+        widget: select
+        default: tr
+        options: [{label: "Türkçe", value: tr}, {label: "English", value: en}]
+      - {label: "Yayın tarihi", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false}
+      - label: "Yazar"
+        name: author
+        widget: select
+        default: ortaklik
+        options:
+          - {label: "Işık Kara Avukatlık Ortaklığı", value: ortaklik}
+          - {label: "Av. Mehmet Kaan Kara", value: mehmet-kaan-kara}
+          - {label: "Av. Osman Bera Işık", value: osman-bera-isik}
+          - {label: "Av. Nisa Nur İslamoğlu Kara", value: nisa-nur-islamoglu-kara}
+          - {label: "Feyza Nur Kaya", value: feyza-nur-kaya}
+      - label: "Çalışma alanı"
+        name: category
+        widget: select
+        required: false
+        options:
+          - {label: "Ticaret Hukuku", value: ticaret-hukuku}
+          - {label: "İş Hukuku", value: is-hukuku}
+          - {label: "Sözleşmeler ve Borçlar Hukuku", value: sozlesmeler-ve-borclar-hukuku}
+          - {label: "İdare Hukuku", value: idare-hukuku}
+          - {label: "Vergi Hukuku", value: vergi-hukuku}
+          - {label: "İcra ve İflas Hukuku", value: icra-ve-iflas-hukuku}
+          - {label: "Bilişim Hukuku", value: bilisim-hukuku}
+          - {label: "Aile Hukuku", value: aile-hukuku}
+          - {label: "Gayrimenkul Hukuku", value: gayrimenkul-hukuku}
+          - {label: "Miras Hukuku", value: miras-hukuku}
+          - {label: "Ceza Hukuku", value: ceza-hukuku}
+          - {label: "Tüketici Hukuku", value: tuketici-hukuku}
+          - {label: "Startup Hukuku", value: startup-hukuku}
+      - label: "Kısa özet"
+        name: description
+        widget: text
+        hint: "Google arama sonuçlarında ve yazı listesinde görünür. İdeali 120-160 karakter."
+        pattern: ['^[\s\S]{50,220}$', "Özet 50 ile 220 karakter arasında olmalı."]
+      - {label: "Kapak görseli", name: image, widget: image, required: false, hint: "İsteğe bağlı. Yatay bir fotoğraf seçin; büyük görseller otomatik küçültülür."}
+      - {label: "Kapak görseli açıklaması", name: image_alt, widget: string, required: false, hint: "Görme engelli okuyucular ve Google için kısa açıklama."}
+      - label: "Metin"
+        name: body
+        widget: markdown
+        hint: "Ara başlıklar için 'Başlık 2' kullanın; 2 veya daha fazla ara başlık olursa yazının yanında otomatik içindekiler listesi çıkar."
+      - label: "Diğer dildeki karşılığı"
+        name: translation
+        widget: relation
+        collection: blog
+        required: false
+        search_fields: ["title"]
+        display_fields: ["title"]
+        value_field: "{{slug}}"
+        hint: "Bu yazının İngilizce (veya Türkçe) çevirisi varsa seçin; dil değiştirme bağlantısı ona gider."
+      - {label: "Güncellenme tarihi", name: updated, widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false, required: false}
+      - {label: "Taslak (yayınlanmasın)", name: draft, widget: boolean, default: false}
