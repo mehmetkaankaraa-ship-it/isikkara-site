@@ -1,0 +1,17 @@
+tr:
+  title: İdare Hukuku
+  order: 4
+  summary: İdari işlemler, iptal ve tam yargı davaları.
+  services:
+  - İdari işlemlere karşı iptal davaları
+  - Tam yargı (tazminat) davaları
+  - İhale ve idari para cezası süreçleri
+  body: ''
+en:
+  title: Administrative Law
+  summary: Administrative acts, annulment actions and full remedy actions.
+  services:
+  - Actions for annulment of administrative acts
+  - Full remedy (compensation) actions
+  - Public procurement and administrative fines
+  body: ''

@@ -1,5 +1,5 @@
 [build]
-  command = "pip install -r requirements.txt && python build_blog.py"
+  command = "pip install -r requirements.txt && python build.py"
   publish = "public"
 
 [build.environment]

@@ -1,0 +1,17 @@
+tr:
+  title: İcra ve İflas Hukuku
+  order: 6
+  summary: Alacak takibi, icra takipleri, konkordato ve iflas.
+  services:
+  - İlamlı ve ilamsız icra takipleri
+  - İtirazın iptali ve alacak davaları
+  - Konkordato ve iflas süreçleri
+  body: ''
+en:
+  title: Enforcement and Insolvency
+  summary: Debt collection, enforcement proceedings, concordat and bankruptcy.
+  services:
+  - Enforcement proceedings with and without judgment
+  - Debt collection and objection cancellation actions
+  - Concordat and bankruptcy proceedings
+  body: ''

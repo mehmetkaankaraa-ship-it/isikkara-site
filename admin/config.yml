@@ -14,8 +14,13 @@ locale: tr
 site_url: https://isikkara.com
 display_url: https://isikkara.com
 
-media_folder: static/img/blog
-public_folder: /img/blog
+media_folder: static/img/yuklenen
+public_folder: /img/yuklenen
+
+i18n:
+  structure: single_file
+  locales: [tr, en]
+  default_locale: tr
 
 slug:
   encoding: ascii
@@ -50,6 +55,7 @@ collections:
         name: author
         widget: select
         default: ortaklik
+        hint: "Liste Ekibimiz bölümünden otomatik gelir."
         options:
           - {label: "Işık Kara Avukatlık Ortaklığı", value: ortaklik}
           - {label: "Av. Mehmet Kaan Kara", value: mehmet-kaan-kara}
@@ -96,3 +102,118 @@ collections:
         hint: "Bu yazının İngilizce (veya Türkçe) çevirisi varsa seçin; dil değiştirme bağlantısı ona gider."
       - {label: "Güncellenme tarihi", name: updated, widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false, required: false}
       - {label: "Taslak (yayınlanmasın)", name: draft, widget: boolean, default: false}
+
+  # ---------------------------------------------------------------- EKİP
+  - name: ekip
+    label: Ekibimiz
+    label_singular: Ekip üyesi
+    description: "Her kişinin Türkçe ve İngilizce bilgileri yan yana düzenlenir. Sıra numarası küçük olan önce gösterilir."
+    folder: content/ekip
+    create: true
+    delete: true
+    extension: yml
+    format: yml
+    slug: "{{name}}"
+    identifier_field: name
+    i18n: true
+    summary: "{{order}}. {{name}}"
+    sortable_fields: ["order", "name"]
+    fields:
+      - {label: "Ad Soyad (Av. ile)", name: name, widget: string, i18n: duplicate, hint: "Örnek: Av. Ayşe Yılmaz"}
+      - {label: "Sıra", name: order, widget: number, value_type: int, default: 10, i18n: duplicate}
+      - {label: "Fotoğraf", name: photo, widget: image, required: false, i18n: duplicate, hint: "Dikey (portre) fotoğraf. Sitede siyah-beyaz gösterilir."}
+      - {label: "Unvan", name: role, widget: string, i18n: true, hint: "Örnek: Kurucu Ortak, Avukat, Stajyer Avukat"}
+      - {label: "Eğitim", name: education, widget: string, required: false, i18n: true}
+      - {label: "Çalışma alanı", name: area, widget: string, required: false, i18n: true}
+      - {label: "Özgeçmiş", name: bio, widget: markdown, required: false, i18n: true, buttons: [bold, italic, link, bulleted-list, heading-two], editor_components: [], hint: "Profil sayfasında görünür. İsteğe bağlı."}
+      - {label: "Sitede gizle", name: hidden, widget: boolean, default: false, required: false, i18n: duplicate}
+
+  # ---------------------------------------------------------------- ÇALIŞMA ALANLARI
+  - name: alanlar
+    label: Çalışma alanları
+    label_singular: Çalışma alanı
+    description: "Yeni alan eklediğinizde kendi sayfası ve menüdeki listede yeri otomatik oluşur."
+    folder: content/alanlar
+    create: true
+    delete: true
+    extension: yml
+    format: yml
+    slug: "{{title}}"
+    identifier_field: title
+    i18n: true
+    summary: "{{order}}. {{title}}"
+    sortable_fields: ["order", "title"]
+    fields:
+      - {label: "Başlık", name: title, widget: string, i18n: true}
+      - {label: "Sıra", name: order, widget: number, value_type: int, default: 20, i18n: duplicate}
+      - {label: "Kısa açıklama", name: summary, widget: string, i18n: true, hint: "Listelerde başlığın altında görünen tek cümle."}
+      - {label: "Verdiğimiz hizmetler", name: services, widget: list, label_singular: "Hizmet", i18n: true, hint: "Her satıra bir hizmet.", field: {label: Hizmet, name: service, widget: string}}
+      - {label: "Ayrıntılı metin", name: body, widget: markdown, required: false, i18n: true, hint: "İsteğe bağlı. Alan sayfasında hizmet listesinin üstünde görünür."}
+      - {label: "Sitede gizle", name: hidden, widget: boolean, default: false, required: false, i18n: duplicate}
+
+  # ---------------------------------------------------------------- SAYFALAR
+  - name: sayfalar
+    label: Sayfa metinleri ve görseller
+    label_singular: Sayfa
+    i18n:
+      structure: single_file
+      locales: [tr, en]
+      default_locale: tr
+    editor: {preview: false}
+    files:
+      - name: anasayfa
+        label: Ana sayfa
+        file: content/sayfalar/anasayfa.yml
+        i18n: true
+        fields:
+          - {label: "Büyük başlık", name: hero_title, widget: text, i18n: true, hint: "Her satır ayrı bir satır olarak gösterilir."}
+          - {label: "Başlık altı metin", name: lede, widget: text, i18n: true}
+          - {label: "Büyük görsel", name: hero_image, widget: image, i18n: duplicate}
+          - {label: "Görsel açıklaması", name: hero_alt, widget: string, i18n: true}
+      - name: hakkimizda
+        label: Hakkımızda (ana sayfadaki tanıtım metni de buradan gelir)
+        file: content/sayfalar/hakkimizda.yml
+        i18n: true
+        fields:
+          - {label: "Sayfa başlığı altı", name: about_lead, widget: string, i18n: true}
+          - {label: "Tanıtım başlığı", name: about_title, widget: string, i18n: true}
+          - {label: "Tanıtım 1. paragraf", name: about_1, widget: text, i18n: true}
+          - {label: "Tanıtım 2. paragraf (gri)", name: about_2, widget: text, i18n: true}
+          - {label: "Çalışma şekli başlığı", name: steps_title, widget: string, i18n: true}
+          - {label: "Çalışma şekli alt başlığı", name: steps_sub, widget: string, i18n: true}
+          - label: "Adımlar"
+            name: steps
+            label_singular: "Adım"
+            widget: list
+            i18n: true
+            fields:
+              - {label: "Başlık", name: title, widget: string}
+              - {label: "Metin", name: text, widget: text}
+      - name: ekip-sayfasi
+        label: Ekibimiz sayfası
+        file: content/sayfalar/ekip.yml
+        i18n: true
+        fields:
+          - {label: "Başlık altı metin", name: team_lead, widget: string, i18n: true}
+          - {label: "Başlık arka plan görseli", name: team_image, widget: image, i18n: duplicate}
+      - name: alanlar-sayfasi
+        label: Çalışma alanları sayfası
+        file: content/sayfalar/calisma-alanlari.yml
+        i18n: true
+        fields:
+          - {label: "Başlık altı metin", name: areas_lead, widget: string, i18n: true}
+      - name: iletisim
+        label: İletişim bilgileri ve genel metinler
+        file: content/sayfalar/iletisim-ve-genel.yml
+        i18n: true
+        fields:
+          - {label: "Telefon", name: phone, widget: string, required: false, i18n: duplicate, hint: "Boş bırakılırsa sitede gösterilmez."}
+          - {label: "E-posta", name: email, widget: string, required: false, i18n: duplicate}
+          - {label: "KEP adresi", name: kep, widget: string, required: false, i18n: duplicate}
+          - {label: "Adres", name: address, widget: text, i18n: duplicate, hint: "Her satır sitede ayrı satırda görünür."}
+          - {label: "Harita bağlantısı", name: map_url, widget: string, required: false, i18n: duplicate}
+          - {label: "Çalışma saatleri", name: hours, widget: string, required: false, i18n: true}
+          - {label: "İletişim sayfası başlık altı", name: contact_lead, widget: string, i18n: true}
+          - {label: "Alt bant başlığı (Bir görüşme planlayalım)", name: cta_title, widget: string, i18n: true}
+          - {label: "Alt bant metni", name: cta_text, widget: string, i18n: true}
+          - {label: "Sayfa altı yasal not", name: footer_note, widget: text, i18n: true}

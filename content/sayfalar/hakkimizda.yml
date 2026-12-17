@@ -1,0 +1,28 @@
+tr:
+  about_lead: İstanbul Şişli’de faaliyet gösteren bir avukatlık ortaklığı.
+  about_title: Ortaklık hakkında
+  about_1: Işık Kara Avukatlık Ortaklığı, İstanbul Şişli’de faaliyet gösteren bir avukatlık ortaklığıdır. Ticaret ve şirketler hukuku başta olmak üzere gerçek ve tüzel kişilere hukuki danışmanlık ve avukatlık hizmeti sunar.
+  about_2: Her dosyada meseleyi ayrıntısıyla anlamayı, seçenekleri açıkça ortaya koymayı ve süreci müvekkille birlikte yürütmeyi esas alırız.
+  steps_title: Nasıl çalışıyoruz
+  steps_sub: Her dosya aynı açık süreçle ilerler.
+  steps:
+  - title: İlk görüşme
+    text: Meseleyi dinliyor, belgeleri inceliyor ve çalışmanın kapsamını birlikte belirliyoruz.
+  - title: Hukuki değerlendirme
+    text: Seçenekleri, riskleri ve olası sonuçları yazılı olarak sizinle paylaşıyoruz.
+  - title: Süreç yönetimi
+    text: Dosyayı yürütüyor, her aşamada düzenli ve anlaşılır biçimde bilgi veriyoruz.
+en:
+  about_lead: A law partnership based in Şişli, Istanbul.
+  about_title: About the partnership
+  about_1: Işık Kara Law Partnership is a law partnership based in Şişli, Istanbul. It provides legal advice and representation to individuals and companies, with a focus on commercial and corporate law.
+  about_2: In every matter, we aim to understand the issue in detail, set out the options clearly and work through the process together with our client.
+  steps_title: How we work
+  steps_sub: Every matter follows the same clear process.
+  steps:
+  - title: Initial meeting
+    text: We listen, review the documents and agree on the scope of work together.
+  - title: Legal assessment
+    text: We share the options, risks and possible outcomes with you in writing.
+  - title: Managing the matter
+    text: We run the matter and keep you informed regularly and clearly at every stage.

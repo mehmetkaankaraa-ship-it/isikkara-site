@@ -1,0 +1,17 @@
+tr:
+  title: Miras Hukuku
+  order: 10
+  summary: Veraset, vasiyetname, mirasın paylaşımı ve tenkis davaları.
+  services:
+  - Mirasçılık belgesi ve mirasın paylaşımı
+  - Vasiyetname düzenlenmesi ve iptali
+  - Tenkis ve muris muvazaası davaları
+  body: ''
+en:
+  title: Inheritance Law
+  summary: Succession, wills, estate division and reduction claims.
+  services:
+  - Certificates of inheritance and estate division
+  - Drafting and challenging wills
+  - Reduction and collusive transfer claims
+  body: ''

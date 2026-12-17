@@ -1,0 +1,17 @@
+tr:
+  title: Bilişim Hukuku
+  order: 7
+  summary: KVKK uyumu, kişisel veriler ve teknoloji sözleşmeleri.
+  services:
+  - KVKK uyum projeleri ve aydınlatma metinleri
+  - Yazılım, lisans ve SaaS sözleşmeleri
+  - E-ticaret ve internet hukuku
+  body: ''
+en:
+  title: IT and Data Protection Law
+  summary: Data protection compliance, personal data and technology contracts.
+  services:
+  - Data protection compliance and privacy notices
+  - Software, licensing and SaaS agreements
+  - E-commerce and internet law
+  body: ''

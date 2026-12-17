@@ -1,0 +1,17 @@
+tr:
+  title: Sözleşmeler ve Borçlar Hukuku
+  order: 3
+  summary: Sözleşmelerin hazırlanması, müzakeresi ve uyuşmazlıkları.
+  services:
+  - Ticari sözleşmelerin hazırlanması ve incelenmesi
+  - Sözleşme müzakereleri
+  - Sözleşmeden doğan alacak ve tazminat davaları
+  body: ''
+en:
+  title: Contracts and Obligations
+  summary: Drafting, negotiating and resolving disputes over contracts.
+  services:
+  - Drafting and reviewing commercial contracts
+  - Contract negotiations
+  - Contractual claims and damages litigation
+  body: ''

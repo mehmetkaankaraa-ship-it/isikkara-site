@@ -1,0 +1,17 @@
+tr:
+  title: İş Hukuku
+  order: 2
+  summary: İş sözleşmeleri, kıdem ve ihbar tazminatı, işe iade davaları.
+  services:
+  - İş sözleşmeleri ve işyeri yönetmelikleri
+  - Kıdem ve ihbar tazminatı talepleri
+  - İşe iade ve işçilik alacağı davaları
+  body: ''
+en:
+  title: Employment Law
+  summary: Employment contracts, severance and notice pay, reinstatement claims.
+  services:
+  - Employment contracts and workplace policies
+  - Severance and notice pay claims
+  - Reinstatement and employee receivables litigation
+  body: ''

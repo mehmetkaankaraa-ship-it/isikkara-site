@@ -1,0 +1,17 @@
+tr:
+  title: Vergi Hukuku
+  order: 5
+  summary: Vergi incelemeleri, tarhiyat süreçleri ve vergi davaları.
+  services:
+  - Vergi incelemeleri ve uzlaşma
+  - Tarhiyat ve vergi cezalarına karşı davalar
+  - Vergisel yükümlülükler konusunda danışmanlık
+  body: ''
+en:
+  title: Tax Law
+  summary: Tax audits, assessments and tax litigation.
+  services:
+  - Tax audits and settlement procedures
+  - Challenging tax assessments and penalties
+  - Advice on tax obligations
+  body: ''

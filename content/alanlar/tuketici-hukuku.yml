@@ -1,0 +1,17 @@
+tr:
+  title: Tüketici Hukuku
+  order: 12
+  summary: Ayıplı mal ve hizmet, tüketici mahkemeleri ve hakem heyetleri.
+  services:
+  - Ayıplı mal ve hizmet uyuşmazlıkları
+  - Tüketici hakem heyeti başvuruları
+  - Tüketici mahkemesi davaları
+  body: ''
+en:
+  title: Consumer Law
+  summary: Defective goods and services, consumer courts and arbitration committees.
+  services:
+  - Disputes over defective goods and services
+  - Applications to consumer arbitration committees
+  - Consumer court litigation
+  body: ''

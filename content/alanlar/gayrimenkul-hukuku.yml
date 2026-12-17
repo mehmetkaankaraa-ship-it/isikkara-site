@@ -1,0 +1,17 @@
+tr:
+  title: Gayrimenkul Hukuku
+  order: 9
+  summary: Tapu işlemleri, kira, ortaklığın giderilmesi ve kat mülkiyeti.
+  services:
+  - Satış ve kira sözleşmeleri, tahliye ve kira tespit davaları
+  - Ortaklığın giderilmesi (izale-i şuyu)
+  - Kat mülkiyeti ve kat karşılığı inşaat
+  body: ''
+en:
+  title: Real Estate Law
+  summary: Title deed transactions, leases, partition and condominium matters.
+  services:
+  - Sale and lease agreements, eviction and rent determination
+  - Partition of co-owned property
+  - Condominium matters and construction-for-share agreements
+  body: ''

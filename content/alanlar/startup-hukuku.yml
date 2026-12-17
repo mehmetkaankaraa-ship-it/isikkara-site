@@ -1,0 +1,17 @@
+tr:
+  title: Startup Hukuku
+  order: 13
+  summary: Girişimlerin kuruluşu, yatırım turları ve ortaklık yapılanması.
+  services:
+  - Kuruluş ve kurucu ortaklar sözleşmesi
+  - Yatırım turları, term sheet ve pay sahipleri sözleşmesi
+  - Çalışan pay opsiyonları (ESOP) ve fikri mülkiyet
+  body: ''
+en:
+  title: Startup Law
+  summary: Company formation for startups, funding rounds and equity structuring.
+  services:
+  - Incorporation and founders’ agreements
+  - Funding rounds, term sheets and shareholders’ agreements
+  - Employee stock option plans (ESOP) and intellectual property
+  body: ''

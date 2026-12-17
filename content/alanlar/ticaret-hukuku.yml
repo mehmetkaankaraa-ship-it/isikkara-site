@@ -1,0 +1,17 @@
+tr:
+  title: Ticaret Hukuku
+  order: 1
+  summary: Şirket kuruluşu, ortaklık ilişkileri, birleşme ve devralmalar.
+  services:
+  - Şirket kuruluşu ve esas sözleşmeler
+  - Pay devri ve ortaklık sözleşmeleri
+  - Birleşme, bölünme ve devralmalar
+  body: ''
+en:
+  title: Commercial Law
+  summary: Company formation, shareholder relations, mergers and acquisitions.
+  services:
+  - Company formation and articles of association
+  - Share transfers and shareholders’ agreements
+  - Mergers, demergers and acquisitions
+  body: ''

@@ -1,0 +1,17 @@
+tr:
+  title: Aile Hukuku
+  order: 8
+  summary: Boşanma, nafaka, velayet ve mal rejimi.
+  services:
+  - Anlaşmalı ve çekişmeli boşanma
+  - Nafaka ve velayet davaları
+  - Mal rejiminin tasfiyesi
+  body: ''
+en:
+  title: Family Law
+  summary: Divorce, alimony, custody and matrimonial property.
+  services:
+  - Uncontested and contested divorce
+  - Alimony and custody proceedings
+  - Division of matrimonial property
+  body: ''

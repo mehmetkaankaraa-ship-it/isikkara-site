@@ -1,0 +1,20 @@
+tr:
+  phone: ''
+  email: ''
+  kep: ''
+  address: |-
+    Merkez Mah. Mecidiyeköy Yolu Cd.
+    Celil Ağa İş Merkezi No:10 K:13 D:53
+    34387 Şişli / İstanbul
+  map_url: https://www.google.com/maps/search/?api=1&query=Celil%20A%C4%9Fa%20%C4%B0%C5%9F%20Merkezi%2C%20Mecidiyek%C3%B6y%20Yolu%20Cd.%20No%3A10%2C%2034387%20%C5%9Ei%C5%9Fli/%C4%B0stanbul
+  hours: Hafta içi 09.00 – 18.00
+  contact_lead: Görüşme talebinizi formla iletebilir ya da bize doğrudan ulaşabilirsiniz.
+  cta_title: Bir görüşme planlayalım.
+  cta_text: Meselenizi kısaca anlatın; size en kısa sürede dönüş yapalım.
+  footer_note: Bu internet sitesindeki bilgiler yalnızca tanıtım ve bilgilendirme amaçlıdır; hukuki görüş niteliği taşımaz.
+en:
+  hours: Weekdays 09:00 – 18:00
+  contact_lead: You can send a meeting request through the form or contact us directly.
+  cta_title: Let’s arrange a meeting.
+  cta_text: Tell us briefly about your matter and we will get back to you shortly.
+  footer_note: The information on this website is for introductory and informational purposes only and does not constitute legal advice. This website has been prepared in accordance with the professional rules of the Union of Turkish Bar Associations.

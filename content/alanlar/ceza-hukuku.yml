@@ -1,0 +1,17 @@
+tr:
+  title: Ceza Hukuku
+  order: 11
+  summary: Soruşturma ve kovuşturma süreçlerinde müdafilik.
+  services:
+  - Soruşturma aşamasında müdafilik
+  - Kovuşturma ve kanun yolu süreçleri
+  - Ekonomik suçlar ve bilişim suçları
+  body: ''
+en:
+  title: Criminal Law
+  summary: Defence counsel in investigation and prosecution.
+  services:
+  - Defence during criminal investigations
+  - Trial and appeal proceedings
+  - Economic and cyber crimes
+  body: ''
