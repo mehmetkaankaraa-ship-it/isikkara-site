@@ -7,6 +7,7 @@ public/   -> Netlify'ın yayınladığı klasör (bu betik üretir)
 
 Çalıştırma: python build.py
 """
+import hashlib
 import copy, html, json, math, os, re, shutil, sys, unicodedata
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
@@ -97,6 +98,10 @@ def read_html(rel):
 def write_html(rel, soup):
     path = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
+    for link in soup.select('link[href]'):
+        href = link['href'].split('?', 1)[0]
+        if href.endswith('assets/site.css'):
+            link['href'] = href[:-len('site.css')] + css_name
     s = str(soup)
     if not s.lower().startswith('<!doctype'):
         s = '<!doctype html>\n' + s
@@ -126,6 +131,14 @@ shutil.copytree(STATIC, OUT)
 shutil.copytree(ADMIN, os.path.join(OUT, 'admin'))
 with open(os.path.join(OUT, 'assets/site.css'), 'a', encoding='utf-8') as f:
     f.write(EXTRA_CSS)
+
+# Keep the original URL available for previously cached pages.
+css_path = os.path.join(OUT, 'assets/site.css')
+with open(css_path, 'rb') as css_file:
+    css_hash = hashlib.sha256(css_file.read()).hexdigest()[:16]
+css_name = f'site.{css_hash}.css'
+shutil.copyfile(css_path, os.path.join(OUT, 'assets', css_name))
+
 open(os.path.join(OUT, 'assets/blog.js'), 'w', encoding='utf-8').write(BLOG_JS)
 for pre in ('', 'en'):
     for sec in ('ekip', 'calisma-alanlari'):
